@@ -1,0 +1,16 @@
+[package]
+name = "p2p-tui-chat"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+# The asynchronous engine. It lets our network, UI, and database run at the same time.
+tokio = { version = "1", features = ["full"] }
+
+# The Terminal UI libraries to draw the cool dashboard and capture keyboard inputs.
+ratatui = "0.26"
+crossterm = "0.27"
+
+# Used to easily turn our chat messages into bytes to send over the network.
+serde = { version = "1.0", features = ["derive"] }
+bincode = "1.3"
